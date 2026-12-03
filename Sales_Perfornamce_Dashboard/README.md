@@ -83,7 +83,7 @@ The goal is to demonstrate **end-to-end Excel data analysis skills** through a s
 ## 🏗️ Project Structure
 
 ```
-📦 PriyaShihora_ExcelDashboard/
+📦 Sales_Perfornamce_Dashboard/
 │
 ├── 📊 PriyaShihora_ExcelDashboard.xlsx   ← Main Excel workbook (entry point)
 ├── 🖼️ 1.Dashboard.png                    ← Dashboard screenshot
